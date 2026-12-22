@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OzNaturaHomeware.csproj">
+    <BuildType Project="Debug" />
+  </Project>
+</Solution>
